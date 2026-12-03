@@ -1,1 +1,0 @@
-import{Controller as t}from"/vendor/hotwired/stimulus.js";export default class extends t{static targets=["content"];toggle(t){t.preventDefault();const e=this.contentTarget.classList.toggle("hidden");t.currentTarget.setAttribute("aria-expanded",String(!e))}}

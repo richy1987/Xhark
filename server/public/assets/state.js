@@ -1,1 +1,0 @@
-export const state={page:1,pageSize:12,searchTerm:"",sort:"stable",filterStatus:"all",filterOs:"all",filterCountry:"all",filterGroup:"all",filterWebcam:"all",lastDigest:"",isLoading:!1,pendingForce:!1,pendingReorder:!1};
