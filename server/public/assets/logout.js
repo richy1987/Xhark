@@ -1,0 +1,1 @@
+window.handleLogout=async function(){if(confirm("Are you sure you want to logout?"))try{(await fetch("/api/logout",{method:"POST",headers:{"Content-Type":"application/json"}})).ok?window.location.href="/":alert("Logout failed. Please try again.")}catch(o){console.error("Logout error:",o),alert("Logout failed. Please try again.")}};

@@ -1,0 +1,1 @@
+import{Controller as e}from"/vendor/hotwired/stimulus.js";export default class extends e{static values={message:String};confirm(e){this.hasMessageValue&&!window.confirm(this.messageValue)&&(e.preventDefault(),e.stopImmediatePropagation())}}

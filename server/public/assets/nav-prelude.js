@@ -1,0 +1,1 @@
+!function(){try{var e=document.documentElement,a=localStorage;e.classList.add("sidebar"===a.getItem("sb_mode")?"nav-pre-sidebar":"nav-pre-topbar"),"true"===a.getItem("sb_collapsed")&&e.classList.add("nav-pre-collapsed"),"true"===a.getItem("nav_hidden")&&e.classList.add("nav-pre-hidden")}catch(e){}}();
