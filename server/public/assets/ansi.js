@@ -1,0 +1,1 @@
+import t from"/vendor/ansi-to-html/ansi-to-html.esm.js";const n=new t({newline:!0,escapeHtml:!0});export function ansiToHtml(t=""){return n.toHtml(t)}
